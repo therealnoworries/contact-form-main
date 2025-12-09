@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Contact form</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+  <main class="form-container">
+
+    <!-- Success Popup -->
+    <div id="success-popup" class="success-popup hidden">
+      <div class="success-svg-and-message">
+         <img src="./assets/images/icon-success-check.svg" alt="success check icon">
+      <strong>Message Sent!</strong>
+      </div>
+      <p>Thanks for completing the form. We'll be in touch soon!</p>
+    </div>
+
+
+    <!-- Contact Form -->
+    <form id="contact-form">
+      <h2 id="contact-us">Contact Us</h2>
+
+      <section class="form-row">
+        <div class="form-group">
+          <label for="first-name">First Name *</label>
+          <input type="text" id="first-name" name="first-name" class="error" required>
+          <span class="error-message" id="error-first-name"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="last-name">Last Name *</label>
+          <input type="text" id="last-name" name="last-name" class="error" required>
+          <span class="error-message" id="error-last-name"></span>
+        </div>
+
+      </section>
+
+      <section class="form-group">
+        <label for="email">Email Address *</label>
+        <input id="email" type="email" name="email" class="error" required>
+        <span class="error-message" id="error-email"></span>
+      </section>
+
+      <fieldset>
+        <legend>Query Type *</legend>
+        <label class="option error">
+          <input type="radio" name="query-type" value="general" class="query-type" required>
+          <span>General Enquiry</span>
+        </label>
+
+        <label class="option error">
+          <input type="radio" name="query-type" value="support" class="query-type" required>
+          <span>Support Request</span>
+        </label>
+
+        <span class="error-message" id="error-query-type"></span>
+      </fieldset>
+
+      <section class="form-group">
+        <label for="message">Message *</label>
+        <textarea name="message" id="message" class="error" required></textarea>
+        <span class="error-message" id="error-message"></span>
+      </section>
+
+      <section class="form-group ">
+        <label for="consent " class="checkbox-label">
+          <input type="checkbox" id="consent" name="consent" class="error" required>
+          I consent to being contacted by the team *
+        </label>
+
+        <span class="error-message" id="error-consent"></span>
+      </section>
+
+      <button type="submit">Submit</button>
+    </form>
+
+  </main>
+  <script src="./main.js"></script>
+</body>
+
+</html>
